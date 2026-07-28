@@ -1,0 +1,22 @@
+{
+  "name": "paper-format-checker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "论文排版检测 — 前端预览与错误报告",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "docx-preview": "^0.4.0",
+    "mammoth": "^1.12.0",
+    "vue": "^3.4.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.0.0",
+    "typescript": "^5.4.0",
+    "vite": "^5.4.0",
+    "vue-tsc": "^2.0.0"
+  }
+}
